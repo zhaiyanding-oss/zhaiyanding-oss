@@ -1,15 +1,14 @@
 # Hi, I'm zhaiyanding-oss 👋
 
-**AI Student · Java Developer · Minecraft Modder**
+**AI Power User · Java Developer · Minecraft Modder**
 
-I'm an Artificial Intelligence student passionate about
-software development, machine learning and game modding.
+I'm passionate about AI-powered development, software
+engineering and game modding.
 
-I started porting Minecraft mods because I wanted to play
-them on my favorite version of the game.
+I enjoy turning ideas into working projects with the help of AI.
 
-- 🎓 Majoring in Artificial Intelligence
-- 🧠 Exploring machine learning and AI applications
+- 🤖 Exploring the possibilities of AI-assisted development
+- 🧠 Interested in machine learning and AI applications
 - 🎮 Building Minecraft mods with Java and Fabric
 - 🌱 Learning by building real-world projects
 
